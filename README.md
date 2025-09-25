@@ -162,18 +162,6 @@ This project demonstrates foundations for:
 - The project uses the alpha version of the API, which may have limitations
 - Embedding dimensions and model capabilities may vary based on the API version
 
-## 🤝 Contributing
-
-Feel free to contribute to this project by:
-- Adding new similarity metrics
-- Exploring different domains and use cases
-- Improving visualization of embeddings
-- Adding performance benchmarks
-
-## 📄 License
-
-This project is for educational and research purposes. Please refer to Google's API terms of service for usage guidelines.
-
 ## 📚 References
 
 - [Gemini Embedding: Generalizable Embeddings from Gemini](https://arxiv.org/pdf/2503.07891)
